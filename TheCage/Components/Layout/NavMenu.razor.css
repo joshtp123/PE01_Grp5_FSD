@@ -1,0 +1,50 @@
+
+.navbar {
+    background-color: #343a40;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-item ::deep .nav-link {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background: none;
+}
+
+    .nav-item ::deep .nav-link:hover {
+        background-color: #495057;
+    }
+
+    .nav-item ::deep .nav-link.active {
+        background-color: #495057;
+    }
+
+.nav-item ::deep .register-btn {
+    background-color: white;
+    color: #343a40;
+}
+
+    .nav-item ::deep .register-btn:hover {
+        background-color: #e2e6ea;
+        color: #343a40;
+    }
