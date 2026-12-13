@@ -7,9 +7,9 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Primitives;
 using System.Security.Claims;
 using System.Text.Json;
-using TheCage.Components.Account.Pages;
-using TheCage.Components.Account.Pages.Manage;
-using TheCage.Data;
+using TheWall.Components.Account.Pages;
+using TheWall.Components.Account.Pages.Manage;
+using TheWall.Data;
 
 namespace Microsoft.AspNetCore.Routing
 {

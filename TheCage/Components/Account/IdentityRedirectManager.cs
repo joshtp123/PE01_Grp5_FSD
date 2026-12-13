@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Components;
 using Microsoft.AspNetCore.Identity;
-using TheCage.Data;
+using TheWall.Data;
 
-namespace TheCage.Components.Account
+namespace TheWall.Components.Account
 {
     internal sealed class IdentityRedirectManager(NavigationManager navigationManager)
     {

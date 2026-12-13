@@ -1,4 +1,4 @@
-namespace TheCage.Components.Account
+namespace TheWall.Components.Account
 {
     public class PasskeyInputModel
     {

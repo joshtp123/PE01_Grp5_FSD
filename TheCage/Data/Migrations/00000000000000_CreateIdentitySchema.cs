@@ -3,7 +3,7 @@ using System;
 
 #nullable disable
 
-namespace TheCage.Migrations
+namespace TheWall.Migrations
 {
     /// <inheritdoc />
     public partial class CreateIdentitySchema : Migration

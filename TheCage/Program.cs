@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Components.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using TheCage.Components;
-using TheCage.Components.Account;
-using TheCage.Data;
+using TheWall.Components;
+using TheWall.Components.Account;
+using TheWall.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 
